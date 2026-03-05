@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "617000028419",
+    "project_id": "farmerquote",
+    "storage_bucket": "farmerquote.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617000028419:android:ff93a778a1b89e1b2b0136",
+        "android_client_info": {
+          "package_name": "com.farmerquote.farmer_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "617000028419-4fj0ummsvcrpg77ai7ks407s1o688mlh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.farmerquote.farmer_app",
+            "certificate_hash": "822facfe05c04a88c0337b771d04a37a8760345e"
+          }
+        },
+        {
+          "client_id": "617000028419-flpi59gkmgkhfl4dguho68v17gn5k9jt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDEyom9oVkDsOYw5H2Kr6NOawKjrdQ1TY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "617000028419-flpi59gkmgkhfl4dguho68v17gn5k9jt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
